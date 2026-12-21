@@ -1,0 +1,20 @@
+SURFACE CMMS – SQLite adatbázissal (SurfKarbantarto.xlsm alapján)
+=================================================================
+Tartalom
+  index.html      – webes felület (mobilbarát)
+  server.py       – háttérszerver + SQLite (csak Python 3.9+ kell)
+  cmms.db         – ELŐRE FELTÖLTÖTT adatbázis: 13 587 hibatétel + 310 szerszámcsere
+                    + listák (gépcsoportok, gépszámok, hibalisták, névsor) az Excelből
+  start_cmms.bat  – indítás dupla kattintással
+
+Indítás
+  1. Másold a mappát egy állandóan futó belső gép HELYI lemezére (pl. C:\CMMS).
+  2. start_cmms.bat
+  3. Böngésző / telefon: http://SZERVERNEV:8080   (tűzfalon a 8080-as port engedélyezése)
+  4. Teams: csatorna -> "+" -> Webhely -> ugyanez a cím.
+
+Megjegyzések
+  - Állásidő = Javítás vége - Megállás ideje (mint az Excelben).
+  - Új megállás max. 16 órával visszamenőleg (Beállítások fülön állítható).
+  - Napi automatikus mentés: backups\ (30 nap). Teljes CSV-export: Adatok fül.
+  - Bejelentkezés nincs: csak belső hálózaton használd; éles indítás előtt IT egyeztetés.
